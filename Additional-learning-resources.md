@@ -17,3 +17,7 @@
 * [JavaScript: The Good Bits](http://shop.oreilly.com/product/9780596517748.do)
 * [Eloquent JavaScript](http://www.amazon.com/Eloquent-JavaScript-Modern-Introduction-Programming/dp/1593275846)
 * [High Performance JavaScript](http://www.amazon.com/Performance-JavaScript-Faster-Application-Interfaces-ebook/dp/B0043D2F62)
+
+## Vim Screencasts
+
+* [Vimcasts](http://vimcasts.org/)
