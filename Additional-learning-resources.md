@@ -1,5 +1,3 @@
-# Additional learning resources
-
 ## Ruby/Rails Screencasts
 
 * [RubyTapas](http://www.rubytapas.com)
